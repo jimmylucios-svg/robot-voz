@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Robot de Voz</string>
+    <string name="accessibility_label">Robot de Voz: controlar apps</string>
+    <string name="accessibility_description">Permite que el Robot de Voz toque botones, escriba, deslice y vuelva atrás en otras apps cuando se lo pides por voz, y que pueda abrir apps aunque esté en segundo plano. El robot no guarda ni envía lo que hay en tu pantalla.</string>
+</resources>
